@@ -1,11 +1,9 @@
 ﻿
 lesson2.HMath _clsmatch = new lesson2.HMath();
 
-Console.WriteLine("Сколько элементов добавить в массив?");
-var count = int.Parse(Console.ReadLine()!);
-Console.WriteLine($"В массиве будет ВСЕГО столько элементов: {count}");
+Console.WriteLine("Сколько элементов добавить в массив?");  
 
-var array = new int[count];
+var array = new int[int.Parse(Console.ReadLine())];
 
 for (var i = 0; i < array.Length; i++)
 {
