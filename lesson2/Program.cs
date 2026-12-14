@@ -1,10 +1,27 @@
 ﻿
 lesson2.HMath _clsmatch = new lesson2.HMath();
 
-Console.WriteLine(_clsmatch.factorial(5));
+Console.WriteLine("Сколько элементов добавить в массив?");
+var count = int.Parse(Console.ReadLine()!);
+Console.WriteLine($"В массиве будет ВСЕГО столько элементов: {count}");
 
-Console.WriteLine(_clsmatch.Max(new int[] {5, 6, 7, 8}));
+var array = new int[count];
 
-Console.WriteLine(_clsmatch.Min(new int[] { 5, 6, 7, 8 }));
+for (var i = 0; i < array.Length; i++)
+{
+    Console.WriteLine($"Введите цифру {i + 1}:");
+    var elm = int.Parse(Console.ReadLine()!);
+    array[i] = elm; 
+}
 
-Console.WriteLine(_clsmatch.Sum(new int[] { 5, 6, 7, 8 }));
+/*Console.WriteLine("Результат факториал 5");
+Console.WriteLine(_clsmatch.factorial(5));*/
+
+Console.WriteLine("Результат для метода МАКС:");
+Console.WriteLine(_clsmatch.Max(array));
+
+Console.WriteLine("Результат для метода МИН:");
+Console.WriteLine(_clsmatch.Min(array));
+
+Console.WriteLine("Результат для метода CУММА:");
+Console.WriteLine(_clsmatch.Sum(array));
